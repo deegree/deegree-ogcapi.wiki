@@ -1,3 +1,4 @@
 Welcome to the deegree-ogcapi wiki!
 
-Information for developers are available here: https://github.com/deegree/deegree3/wiki. 
+- deegree ogcapi [README](../blob/main/README.md)
+- Information for developers are available here: https://github.com/deegree/deegree3/wiki. 
