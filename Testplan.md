@@ -1,4 +1,4 @@
-# Test Plan deegree-OGCAPI Testplan (Stand: November 2024)
+# Test plan deegree ogcapi (version 1.3.x)
 
 ### Test Case-01: `/deegree-ogcapi/datasets/`
 
